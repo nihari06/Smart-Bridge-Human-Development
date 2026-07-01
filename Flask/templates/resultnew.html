@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HDI Prediction Result</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI', sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            background:
+            linear-gradient(
+                rgba(0,0,0,0.3),
+                rgba(0,0,0,0.3)
+            ),
+            url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80');
+
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;
+        }
+
+        .container{
+
+            width:32%;
+            max-width:400px;
+
+            background:rgba(0,0,0,0.18);
+
+            backdrop-filter:blur(10px);
+
+            border-radius:25px;
+
+            padding:30px 25px;
+
+            text-align:center;
+
+            box-shadow:0 8px 20px rgba(0,0,0,0.4);
+
+            border:1px solid rgba(255,255,255,0.15);
+        }
+
+        h1{
+
+            color:#7fd3ff;
+
+            font-size:24px;
+
+            margin-bottom:25px;
+
+            text-shadow:0 0 8px #7fd3ff;
+        }
+
+        h2{
+
+            color:#3CFF8F;
+
+            font-size:20px;
+
+            margin-bottom:30px;
+
+            text-shadow:0 0 8px #3CFF8F;
+
+            line-height:1.5;
+        }
+
+        .btn{
+
+            display:inline-block;
+
+            text-decoration:none;
+
+            padding:10px 28px;
+
+            border-radius:40px;
+
+            background:linear-gradient(to right,#00c6ff,#0072ff);
+
+            color:white;
+
+            font-size:16px;
+
+            font-weight:bold;
+
+            transition:0.3s;
+        }
+
+        .btn:hover{
+
+            transform:scale(1.05);
+
+            box-shadow:0 0 15px #00c6ff;
+        }
+
+        @media(max-width:768px){
+
+            .container{
+                width:90%;
+            }
+
+            h1{
+                font-size:20px;
+            }
+
+            h2{
+                font-size:18px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Human Development Index</h1>
+
+        <h2>{{ prediction_text }}</h2>
+
+        <a href="/Prediction" class="btn">
+            Predict Again
+        </a>
+
+    </div>
+
+</body>
+</html>
